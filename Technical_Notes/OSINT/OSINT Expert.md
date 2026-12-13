@@ -253,7 +253,7 @@ Discord servers contain valuable intelligence on hacker groups, gaming communiti
 Reddit users often provide highly personal information across pseudonymous accounts. Tools: **Redective**, **Pushshift API** (historical data), **Reddit Search** (pullpush.io). Technique: Analyze posting history across subreddits to build a behavioral profile. Look for: work-related posts (reveals employer), location posts, health discussions, and relationship mentions. **Underrated:** Sort by "controversial" to find the target's emotional triggers.
 
 ### Step 40 — Username OSINT & Cross-Platform Pivoting
-A single username can unlock a target's entire digital life. Tools: **Sherlock**, **WhatsMyName**, **Namechk**, **UserSearch.org**, **Maigret** (most powerful). Maigret checks 2,000+ websites and generates detailed reports. **Critical technique:** Targets often use the same username with slight variations — search for variations: `username`, `username1`, `_username_`, `username_official`.
+A single username can unlock a target's entire digital life. Tools: **Sherlock**, **WhatsMyName**, **Namechk**, **[UserSearch](https://usersearch.com/)**, **Maigret** (most powerful). Maigret checks 2,000+ websites and generates detailed reports. **Critical technique:** Targets often use the same username with slight variations — search for variations: `username`, `username1`, `_username_`, `username_official`.
 
 ### Step 41 — Reverse Image Search (Multi-Engine Approach)
 Single-engine reverse image search misses too much. Build a workflow:
